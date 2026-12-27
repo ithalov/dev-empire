@@ -7,7 +7,7 @@
 <p align="center"><strong>Start with an idea. Build a company. Make your mark.</strong><br>A software company tycoon, made in Brazil for players around the world.</p>
 
 <p align="center">
-  <a href="https://github.com/ithalov/dev-empire/releases/tag/v2.30.0"><img src="https://img.shields.io/badge/version-2.30.0-F28C28?style=flat-square" alt="Version 2.30.0"></a>
+  <a href="https://github.com/ithalov/dev-empire/releases/tag/v2.31.0"><img src="https://img.shields.io/badge/version-2.31.0-F28C28?style=flat-square" alt="Version 2.31.0"></a>
   <img src="https://img.shields.io/badge/status-BETA-9B59B6?style=flat-square" alt="Beta — in development">
   <img src="https://img.shields.io/badge/platform-Windows_x64_%26_Android-0078D4?style=flat-square" alt="Windows x64 and Android">
   <img src="https://img.shields.io/badge/languages-7-2E7D32?style=flat-square" alt="Seven interface languages">
@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ithalov/dev-empire/releases/download/v2.30.0/Dev-Empire-2.30.0-Android-test.apk"><img src="https://img.shields.io/badge/ANDROID-TEST_APK_2.30.0-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download Android test APK 2.30.0"></a>
-  <a href="https://github.com/ithalov/dev-empire/releases/download/v2.30.0/Dev-Empire-Setup-2.30.0.exe"><img src="https://img.shields.io/badge/WINDOWS-INSTALLER_2.30.0-0078D4?style=for-the-badge&logo=github&logoColor=white" alt="Download Windows installer 2.30.0"></a><br>
-  <a href="https://github.com/ithalov/dev-empire/releases/download/v2.30.0/Dev-Empire-2.30.0-Windows.exe">Windows portable edition — play without installation</a>
+  <a href="https://github.com/ithalov/dev-empire/releases/download/v2.31.0/Dev-Empire-2.31.0-Android-test.apk"><img src="https://img.shields.io/badge/ANDROID-TEST_APK_2.31.0-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download Android test APK 2.31.0"></a>
+  <a href="https://github.com/ithalov/dev-empire/releases/download/v2.31.0/Dev-Empire-Setup-2.31.0.exe"><img src="https://img.shields.io/badge/WINDOWS-INSTALLER_2.31.0-0078D4?style=for-the-badge&logo=github&logoColor=white" alt="Download Windows installer 2.31.0"></a><br>
+  <a href="https://github.com/ithalov/dev-empire/releases/download/v2.31.0/Dev-Empire-2.31.0-Windows.exe">Windows portable edition — play without installation</a>
 </p>
 
 <p align="center">
@@ -73,7 +73,7 @@ Your feedback helps shape the game as it grows.
 
 Play with **touch controls in landscape**. Mobile has a compact navigation rail, horizontally scrolling tabs and full-screen dialogs. Tap bubbles in focus mode, and use pinch gestures or the zoom buttons to explore your company. Progress is stored on the device, with save import/export and automatic saving when the app goes into the background.
 
-Download **[Dev-Empire-2.30.0-Android-test.apk](https://github.com/ithalov/dev-empire/releases/download/v2.30.0/Dev-Empire-2.30.0-Android-test.apk)** on your Android device, open it and allow your browser or file manager to install it if Android asks. This is a **debug/test build** for beta feedback; device compatibility and touch layouts are still being refined.
+Download **[Dev-Empire-2.31.0-Android-test.apk](https://github.com/ithalov/dev-empire/releases/download/v2.31.0/Dev-Empire-2.31.0-Android-test.apk)** on your Android device, open it and allow your browser or file manager to install it if Android asks. This is a **debug/test build** for beta feedback; device compatibility and touch layouts are still being refined.
 
 ## Languages
 
@@ -87,13 +87,13 @@ Choose the edition for your device:
 
 | Download | Requirements | Approximate size |
 |---|---|---|
-| **[Android test APK](https://github.com/ithalov/dev-empire/releases/download/v2.30.0/Dev-Empire-2.30.0-Android-test.apk)** | Android 7.0+ · landscape · touch controls | 69 MB |
-| **[Windows installer](https://github.com/ithalov/dev-empire/releases/download/v2.30.0/Dev-Empire-Setup-2.30.0.exe)** | Windows x64 · installation with shortcuts | 158 MB |
-| **[Windows portable](https://github.com/ithalov/dev-empire/releases/download/v2.30.0/Dev-Empire-2.30.0-Windows.exe)** | Windows x64 · open and play | 144 MB |
+| **[Android test APK](https://github.com/ithalov/dev-empire/releases/download/v2.31.0/Dev-Empire-2.31.0-Android-test.apk)** | Android 7.0+ · landscape · touch controls | 69 MB |
+| **[Windows installer](https://github.com/ithalov/dev-empire/releases/download/v2.31.0/Dev-Empire-Setup-2.31.0.exe)** | Windows x64 · installation with shortcuts | 158 MB |
+| **[Windows portable](https://github.com/ithalov/dev-empire/releases/download/v2.31.0/Dev-Empire-2.31.0-Windows.exe)** | Windows x64 · open and play | 144 MB |
 
 Both Windows editions include the runtime. After opening the game, found your company and follow the founder's guide.
 
-**Beta 2.30.0 · Single-player · Offline gameplay · Local saves and save import/export.** Saves are stored separately on each device. Export a backup before updating or moving saves between devices.
+**Beta 2.31.0 · Single-player · Offline gameplay · Local saves and save import/export.** Saves are stored separately on each device. Export a backup before updating or moving saves between devices.
 
 <details>
 <summary><strong>Download notes</strong></summary>
@@ -109,16 +109,16 @@ Both Windows editions include the runtime. After opening the game, found your co
 
 Dev Empire is in active development. Bugs may occur, and updates can change content, balance and the interface.
 
-**Beta 2.30.0** expands the decisions behind every product. Recent highlights:
+**Beta 2.31.0** makes the business side make more sense. Recent highlights:
 
-- **Engines and libraries:** develop your own technology, license it to rivals or build with theirs.
-- **Patents and platform ports:** protect inventions and bring your in-game products to new platforms as the years advance.
-- **A fuller development cycle:** plan features, build a prototype, move through alpha and beta, and decide when to launch or enter early access.
-- **Life after launch:** manage reported bugs, dedicated support, fan communities, technical debt and refactoring.
-- **People and business:** recruit trainees, compete for government contracts and tailor marketing to your audience.
-- **A living company:** explore the street outside your headquarters, watch the office change with the era and keep growing on Windows or Android.
+- **Fans:** grow an audience that brings more customers to everything you make.
+- **Clearer users and prices:** see who joins, who leaves and what to do about it.
+- **Live tender auctions:** outbid your rivals for government contracts.
+- **Disks before downloads:** early products ship on physical media; build a factory to make your own.
+- **Run what you buy:** manage the team, products and projects of acquired companies.
+- **A moving stock market** and a store worth running.
 
-Read the **[2.30.0 release notes](https://github.com/ithalov/dev-empire/releases/tag/v2.30.0)** for the latest additions and mobile beta details.
+Read the **[2.31.0 release notes](https://github.com/ithalov/dev-empire/releases/tag/v2.31.0)** for the latest additions and mobile beta details.
 
 ## Help shape the next chapter
 
@@ -126,4 +126,4 @@ Read the **[2.30.0 release notes](https://github.com/ithalov/dev-empire/releases
 
 ---
 
-<p align="center"><strong>Made in Brazil. Built for your next big idea.</strong><br><a href="https://github.com/ithalov/dev-empire/releases/download/v2.30.0/Dev-Empire-2.30.0-Windows.exe">Start your company on Windows.</a> · <a href="https://github.com/ithalov/dev-empire/releases/download/v2.30.0/Dev-Empire-2.30.0-Android-test.apk">Try the Android beta.</a></p>
+<p align="center"><strong>Made in Brazil. Built for your next big idea.</strong><br><a href="https://github.com/ithalov/dev-empire/releases/download/v2.31.0/Dev-Empire-2.31.0-Windows.exe">Start your company on Windows.</a> · <a href="https://github.com/ithalov/dev-empire/releases/download/v2.31.0/Dev-Empire-2.31.0-Android-test.apk">Try the Android beta.</a></p>
